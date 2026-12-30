@@ -1,0 +1,11 @@
+# ===================================
+#   Flowersssun - Настройки
+# ===================================
+enabled: true
+play-sound: true
+sound-volume: 1.0
+sound-pitch: 1.0
+cooldown-ms: 500
+open-message: ""
+cooldown-message: "&cПодождите %time% мс!"
+block-in-pvp-regions: false
