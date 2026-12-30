@@ -1,0 +1,23 @@
+name: Flowersssun
+version: 1.0.0
+main: com.flowersssun.enderchest.Flowersssun
+api-version: '1.21'
+author: Franix
+description: Открывает эндер-сундук прямо из руки, без установки блока.
+
+commands:
+  flowersssun:
+    description: Перезагрузить конфиг плагина
+    permission: flowersssun.admin
+    aliases: [fsreload]
+
+permissions:
+  flowersssun.use:
+    description: Использование эндер-сундука из руки
+    default: true
+  flowersssun.bypass.cooldown:
+    description: Обход кулдауна
+    default: op
+  flowersssun.admin:
+    description: Доступ к перезагрузке конфига
+    default: op
